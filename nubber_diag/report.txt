@@ -1,0 +1,54 @@
+Nubber Diagnostics
+Timestamp: 2025-10-27 17:42:37 -0700
+Project dir: /Users/codewarrior/Documents/nubber-mvp
+
+------------------------------------------------------------
+# 1) macOS / Hardware
+ProductName:		macOS
+ProductVersion:		15.6.1
+BuildVersion:		24G90
+CPU: Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz
+HW: Hardware:
+HW: 
+HW:     Hardware Overview:
+HW: 
+HW:       Model Name: MacBook Pro
+HW:       Model Identifier: MacBookPro16,1
+HW:       Processor Name: 8-Core Intel Core i9
+HW:       Processor Speed: 2.3 GHz
+HW:       Number of Processors: 1
+HW:       Total Number of Cores: 8
+HW:       L2 Cache (per Core): 256 KB
+HW:       L3 Cache: 16 MB
+HW:       Hyper-Threading Technology: Enabled
+HW:       Memory: 32 GB
+HW:       System Firmware Version: 2075.140.4.0.0 (iBridge: 22.16.16083.0.0,0)
+HW:       OS Loader Version: 583~2210
+HW:       Serial Number (system): C02CF8B9MD6T
+HW:       Hardware UUID: 9DAA6DB7-A55C-5D19-9A38-1CDA556E81C5
+HW:       Provisioning UDID: 9DAA6DB7-A55C-5D19-9A38-1CDA556E81C5
+HW:       Activation Lock Status: Disabled
+HW: 
+Disk usage:
+DF: Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+DF: /dev/disk1s1s1   932Gi    10Gi    29Gi    27%    426k  300M    0%   /
+DF: devfs            234Ki   234Ki     0Bi   100%     808     0  100%   /dev
+DF: /dev/disk1s3     932Gi   4.9Gi    29Gi    15%    6.3k  300M    0%   /System/Volumes/Preboot
+DF: /dev/disk1s5     932Gi   1.0Gi    29Gi     4%       1  300M    0%   /System/Volumes/VM
+DF: /dev/disk1s6     932Gi   2.9Mi    29Gi     1%      26  300M    0%   /System/Volumes/Update
+DF: /dev/disk1s2     932Gi   884Gi    29Gi    97%    3.9M  300M    1%   /System/Volumes/Data
+DF: map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+DF: /dev/disk7s1     8.4Gi   8.1Gi   248Mi    98%      13  2.5M    0%   /Library/Developer/CoreSimulator/Cryptex/Images/bundle/SimRuntimeBundle-F3F30CEC-1AC1-4B34-803B-A55FEF34ECF5
+DF: /dev/disk11s1    8.5Gi   8.2Gi   251Mi    98%      13  2.6M    0%   /Library/Developer/CoreSimulator/Cryptex/Images/bundle/SimRuntimeBundle-7D73DB53-CFFF-428B-A2F6-55956E8A50CB
+DF: /dev/disk15s1    8.5Gi   8.2Gi   251Mi    98%      13  2.6M    0%   /Library/Developer/CoreSimulator/Cryptex/Images/bundle/SimRuntimeBundle-B6422023-AEA3-49F1-A1B3-6D18E57C38EE
+Top 10 memory processes:
+PS: codewarrior      89516   0.1  3.2 109096900 1075740   ??  Ss    5:28PM   1:49.15 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+PS: codewarrior      88862   0.3  1.4 1489632616 456512   ??  S     5:22PM   0:28.73 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/141.0.7390.66/Helpers/Google Chrome Helper (Renderer).app/Contents/MacOS/Google Chrome Helper (Renderer) --type=renderer --metrics-client-id=016253f8-7266-4aa3-9c0d-e2d2cdd0a38e --origin-trial-disabled-features=CanvasTextNg|WebAssemblyCustomDescriptors --lang=en-US --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=17 --time-ticks-at-unix-epoch=-1761032098951628 --launch-time-ticks=578849966949 --shared-files --metrics-shmem-handle=1752395122,r,13905556066024270807,17685520679120343109,2097152 --field-trial-handle=1718379636,r,12407275203557429648,10045885884048004158,262144 --variations-seed-version=20251027-090104.013000 --seatbelt-client=138
+PS: codewarrior      88822   2.8  1.4 1489405248 462488   ??  S     5:22PM   1:12.69 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/141.0.7390.66/Helpers/Google Chrome Helper (Renderer).app/Contents/MacOS/Google Chrome Helper (Renderer) --type=renderer --metrics-client-id=016253f8-7266-4aa3-9c0d-e2d2cdd0a38e --origin-trial-disabled-features=CanvasTextNg|WebAssemblyCustomDescriptors --lang=en-US --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=8 --time-ticks-at-unix-epoch=-1761032098951628 --launch-time-ticks=578847763319 --shared-files --metrics-shmem-handle=1752395122,r,18284653720721974718,17216346032298243255,2097152 --field-trial-handle=1718379636,r,12407275203557429648,10045885884048004158,262144 --variations-seed-version=20251027-090104.013000 --seatbelt-client=120
+PS: root               322   0.0  1.3 58874908 425756   ??  Ss   Mon11PM  25:55.93 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+PS: codewarrior      88870   0.0  1.2 1492927704 411316   ??  S     5:22PM   0:12.07 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/141.0.7390.66/Helpers/Google Chrome Helper (Renderer).app/Contents/MacOS/Google Chrome Helper (Renderer) --type=renderer --metrics-client-id=016253f8-7266-4aa3-9c0d-e2d2cdd0a38e --origin-trial-disabled-features=CanvasTextNg|WebAssemblyCustomDescriptors --lang=en-US --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=23 --time-ticks-at-unix-epoch=-1761032098951628 --launch-time-ticks=578850597404 --shared-files --metrics-shmem-handle=1752395122,r,10347265638837076518,15682059075983127637,2097152 --field-trial-handle=1718379636,r,12407275203557429648,10045885884048004158,262144 --variations-seed-version=20251027-090104.013000 --seatbelt-client=140
+PS: _windowserver      203   8.6  1.0 44378132 341716   ??  Ss   Mon11PM 805:47.73 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+PS: codewarrior      89574   0.0  0.9 35892704 303288   ??  Ss    5:28PM   0:07.80 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+PS: codewarrior      88949   0.3  0.9 1491027744 316300   ??  S     5:22PM   0:11.06 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Renderer).app/Contents/MacOS/Code Helper (Renderer) --type=renderer --user-data-dir=/Users/codewarrior/Library/Application Support/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --app-path=/Applications/Visual Studio Code.app/Contents/Resources/app --enable-sandbox --enable-blink-features=HighlightAPI --disable-blink-features=FontMatchingCTMigration,StandardizedBrowserZoom, --lang=en-US --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --time-ticks-at-unix-epoch=-1761032098951763 --launch-time-ticks=578856645496 --shared-files --field-trial-handle=1718379636,r,14379091066127786761,1129200349611767571,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,FontationsLinuxSystemFonts,MacWebContentsOcclusion,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts --variations-seed-version --vscode-window-config=vscode:e3a2cb86-7e82-45cf-9108-c2992c78135c --seatbelt-client=55
+PS: codewarrior      88703   0.0  0.9 102083304 317076   ??  S     5:22PM   0:25.76 /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+PS: codewarrior      88910   0.0  0.8 36958476 284904   ??  S     5:22PM   0:24.89 /Applications/OneDrive.app/Contents/MacOS/OneDrive
